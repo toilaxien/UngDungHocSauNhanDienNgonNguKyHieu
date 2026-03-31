@@ -28,7 +28,7 @@ Các lớp (29): A-Z, SPACE, DELETE, và NOTHING.
 
 👥 Nhóm tác giả:
 
-Ngô Bình Xuyên, Phan Tôn Lộc Nguyên, Nguyễn Quốc Việt, Lê Thanh Đạo.
+Ngô Bình Xuyên, Phan Tôn Lộc Nguyên, Nguyễn Quốc Việt, Lê Thành Đạo.
 
 Giảng viên hướng dẫn: Lê Thị Vĩnh Thanh.
 ![Recording-2025-11-16-154042 (1)](https://github.com/user-attachments/assets/9d13d8e9-d0a7-4ad8-b97a-18d086f27c32)
