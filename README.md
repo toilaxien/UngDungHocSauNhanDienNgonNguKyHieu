@@ -1,4 +1,4 @@
-# Real-Time ASL Recognition System: YOLOv12x & RT-DETR
+# Real-Time ASL Recognition System: 
 
 This project focuses on implementing and comparing two state-of-the-art Object Detection models, YOLOv12x and RT-DETR, for real-time American Sign Language (ASL) alphabet recognition.
 
