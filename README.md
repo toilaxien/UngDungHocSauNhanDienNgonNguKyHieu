@@ -1,35 +1,84 @@
-Real-Time ASL Recognition System: YOLOv12x & RT-DETR
-Dự án này tập trung vào việc triển khai và so sánh các mô hình Object Detection (Phát hiện đối tượng) tiên tiến nhất hiện nay là YOLOv12x và RT-DETR để nhận diện bảng chữ cái Ngôn ngữ ký hiệu Mỹ (ASL) trong môi trường thời gian thực.
+# Real-Time ASL Recognition System: YOLOv12x & RT-DETR
 
-Thay vì chỉ phân loại ảnh tĩnh, hệ thống này được thiết kế để tự động phát hiện vị trí bàn tay và phiên dịch ký hiệu trực tiếp từ luồng video (webcam).
+This project focuses on implementing and comparing two state-of-the-art Object Detection models, YOLOv12x and RT-DETR, for real-time American Sign Language (ASL) alphabet recognition.
 
-🚀 Tính năng nổi bật
-Phát hiện đa đối tượng: Nhận diện và bao khung (bounding box) bàn tay thực hiện ký hiệu ASL.
+Instead of only classifying static images, the system is designed to automatically detect hand positions and translate ASL signs directly from live webcam video streams.
 
-Tối ưu thời gian thực: * YOLOv12x: Đạt tốc độ xử lý 25.82 FPS với độ ổn định cao (85.99%).
+---
 
-RT-DETR: Kiến trúc Transformer thời gian thực cho độ chính xác ổn định trong các điều kiện ánh sáng phức tạp.
+## 🚀 Key Features
 
-Khả năng tổng quát hóa: Mô hình được tinh chỉnh để giảm thiểu hiện tượng "sụp đổ độ chính xác" khi chuyển từ phòng thí nghiệm ra môi trường thực tế.
+### Multi-Object Detection
 
-📊 Mô hình triển khai
-Trong hệ thống này, chúng tôi tập trung vào hai kiến trúc chủ chốt:
+Detects and localizes ASL hand signs using bounding boxes in real time.
 
-YOLOv12x (Attention-centric): Sử dụng cơ chế chú ý (attention) giúp mô hình tập trung tốt hơn vào các chi tiết nhỏ của ngón tay. Đây là mô hình cho sự cân bằng tốt nhất giữa độ trễ và độ chính xác.
+### Real-Time Performance
 
-RT-DETR (Real-Time DEtection TRansformer): Loại bỏ nhu cầu về NMS (Non-Maximum Suppression), giúp quá trình suy luận mượt mà hơn trên các dòng video.
+* **YOLOv12x:** Achieved 25.82 FPS with high stability performance (85.99%).
+* **RT-DETR:** Utilizes a real-time Transformer-based architecture to deliver stable accuracy under challenging lighting conditions.
 
-📁 Dữ liệu huấn luyện
-Hệ thống sử dụng bộ dữ liệu ASL Alphabet từ Kaggle (tác giả Akash Nagaraj).
+### Generalization Capability
 
-Số lượng: 87,000 ảnh huấn luyện.
+The models were fine-tuned to minimize performance degradation when transitioning from controlled laboratory environments to real-world scenarios.
 
-Các lớp (29): A-Z, SPACE, DELETE, và NOTHING.
+---
 
-👥 Nhóm tác giả:
+## 📊 Implemented Models
 
-Ngô Bình Xuyên, Phan Tôn Lộc Nguyên, Nguyễn Quốc Việt, Lê Thành Đạo.
+This system focuses on two core architectures:
 
-Giảng viên hướng dẫn: Lê Thị Vĩnh Thanh.
+### YOLOv12x (Attention-Centric)
+
+Leverages advanced attention mechanisms to better capture subtle finger movements and fine-grained hand features. It provides the best balance between inference speed and recognition accuracy.
+
+### RT-DETR (Real-Time Detection Transformer)
+
+Eliminates the need for Non-Maximum Suppression (NMS), enabling smoother and more efficient inference on real-time video streams.
+
+---
+
+## 📁 Training Dataset
+
+The system was trained using the **ASL Alphabet Dataset** from Kaggle by **Akash Nagaraj**.
+
+### Dataset Information
+
+* **Training Images:** 87,000
+* **Classes (29):**
+
+  * A–Z
+  * SPACE
+  * DELETE
+  * NOTHING
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* PyTorch
+* YOLOv12x
+* RT-DETR
+* OpenCV
+* Computer Vision
+* Deep Learning
+
+---
+
+## 👥 Authors
+
+* Ngo Binh Xuyen
+* Phan Ton Loc Nguyen
+* Nguyen Quoc Viet
+* Le Thanh Dao
+
+### Supervisor
+
+* Le Thi Vinh Thanh
+
+---
+
+## 🎥 Demo
+
 ![Recording-2025-11-16-154042 (1)](https://github.com/user-attachments/assets/9d13d8e9-d0a7-4ad8-b97a-18d086f27c32)
 
